@@ -44,7 +44,25 @@ public:
 
         }
     }
-    
+
+    void searchMovie(string name){
+        bool found = false;
+
+        for(int i =0;i<movies.size();i++){
+            if(movies[i].Moviename==name){
+                cout<<"Movie is founded : ";
+                movies[i].DisplayMovie();
+                found = true;
+                break;
+
+            }
+        }
+        if(!found){
+            cout<<"Movie not found : "<<endl;
+
+        }
+
+    }
 
 };
 
@@ -54,6 +72,7 @@ int main(){
     Movie movie1(101,"Chhava","action",240);
     Movie movie2(102,"Intersetllar","Action",235);
     Movie movie3(103,"Dhurnadar","Action",345);
+    
 
 
     cout << "===== BOOK MY SHOW =====" << endl;
