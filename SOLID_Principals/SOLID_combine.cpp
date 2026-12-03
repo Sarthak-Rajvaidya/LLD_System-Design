@@ -69,24 +69,29 @@ public:
 
 int main(){
 
+    Moviemanager manager;
+
     Movie movie1(101,"Chhava","action",240);
     Movie movie2(102,"Intersetllar","Action",235);
     Movie movie3(103,"Dhurnadar","Action",345);
-    
+
+    manager.addmovie(movie1);
+    manager.addmovie(movie2);
+    manager.addmovie(movie3);
+
+
+
 
 
     cout << "===== BOOK MY SHOW =====" << endl;
 
-    cout << "\nAvailable Movies:\n" << endl;
+    manager.DisplayMovie();
 
-    movie1.DisplayMovie();
-    cout<<endl;
-
-    movie2.DisplayMovie();
-    cout<<endl;
-
-    movie3.DisplayMovie();
-    cout<<endl;
+    string name;
+    cout<<"\n Enter movies to search : ";
+    getline(cin,name);
+    manager.searchMovie(name);
+    return 0;
 
 
 
