@@ -28,6 +28,26 @@ public:
 
 };
 
+class Moviemanager{
+private:
+    vector<Movie>movies;
+public:
+    void addmovie(Movie movie){
+        movies.push_back(movie);
+    }
+    void DisplayMovie(){
+        cout<<"\n Available movies : ";
+        int n = movies.size();
+
+        for(int i =0;i<n;i++){
+            cout<<i+1<<"."<<movies[i].Moviename<<endl;
+
+        }
+    }
+    
+
+};
+
 
 int main(){
 
