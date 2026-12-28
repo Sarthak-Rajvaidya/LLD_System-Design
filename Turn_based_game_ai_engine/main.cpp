@@ -1,21 +1,23 @@
-#include<iostream>
-#include<string>
-#include<vector>
+
+#include <iostream>
+#include <string>
+#include <vector>
 using namespace std;
 
+// Forward declarations
+class Board;
+class Player;
+class Move;
+class GameResult;
 
-public Board start(){
+// Game functions
+Board start();
 
-}
-public void move(Board board,Player player,Move move){
+void move(Board& board, Player& player, const Move& move);
 
-}
+GameResult iscomplete(const Board& board);
 
-public Gameresult iscomplete(Board board){
-    
-}
+int main() {
 
-
-int main(){
     return 0;
 }
