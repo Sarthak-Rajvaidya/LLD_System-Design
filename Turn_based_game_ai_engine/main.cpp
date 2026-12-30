@@ -29,6 +29,10 @@ void move(Board& board, Player& player, const Move& move);
 
 GameResult iscomplete(const Board& board);
 
+class TicTactoe : public Board{
+
+}
+
 
 
 int main() {
